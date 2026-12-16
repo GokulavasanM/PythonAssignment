@@ -5,13 +5,13 @@ class developer:
         Required = Totalworkunits / Efficiency
         print("it takes",Required,"to complete")
 
-class Seniordeveloper:
+class Seniordeveloper(developer):
     def CalculateCompletionDays(self):
         Totalworkunits=50
         Efficiency=2.5
         Required = Totalworkunits / Efficiency
         print("it takes",Required,"to complete")
-class Juniordeveloper:
+class Juniordeveloper(Seniordeveloper):
     def CalculateCompletionDays(self):
         Totalworkunits=50
         Efficiency=0.5
